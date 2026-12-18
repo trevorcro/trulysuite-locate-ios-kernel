@@ -28,6 +28,14 @@
 	<string>Show where this phone is, so you can find it if it is lost.</string>
 	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
 	<string>Lets you find this iPhone if it is lost, even when Truly Locate is closed.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>If you turn it on, a lost phone can take a front or back photo for you, its owner. Off until you choose it.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>If you turn it on, you, the owner, can listen to a lost phone's microphone. Off until you choose it.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Lets you pick a photo from your library, such as one for your profile.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Saves photos you choose to keep to your library.</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>UIApplicationSceneManifest</key>
